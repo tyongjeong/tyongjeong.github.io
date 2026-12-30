@@ -2,6 +2,20 @@
 
 이 사이트는 별도 빌드 과정 없이 GitHub Pages에서 사용하는 HTML/CSS 기반 정적 사이트입니다. 글은 HTML의 제목과 본문 부분만 변경하면 됩니다.
 
+## 이미 만들어 둔 글 작성 페이지
+
+아래 파일은 제목과 디자인만 있고 본문은 Coming soon 상태입니다. GitHub main 브랜치에서 파일을 열고 연필 아이콘을 누른 다음, id="article-content"인 div 안의 Coming soon 문단을 실제 본문으로 교체하세요. HTML 주석에는 작성 예시가 있습니다.
+
+- [Microneedle-based drug delivery](project-microneedle-drug-delivery.html)
+- [Virus-inspired Drug Delivery System](project-virus-inspired-drug-delivery-system.html)
+- [History of Drug delivery](note-history-of-drug-delivery.html)
+- [About Immunotherapy for cancer](note-about-immunotherapy-for-cancer.html)
+- [Using Trogocytosis for drug delivery](note-using-trogocytosis-for-drug-delivery.html)
+- [Laponite](note-laponite.html)
+- [Coacervates: Liquid Condensates](note-coacervates-liquid-condensates.html)
+
+작성 후 research.html 또는 study-notes.html의 해당 카드에서 Coming soon 표시를 지우고 원한다면 한 줄 요약을 추가하세요. 기존 microneedle-drug-delivery.html은 Study Notes 글이며, project-microneedle-drug-delivery.html은 별개의 Research Project입니다.
+
 ## 기본 파일
 - index.html: 메인 화면, 자기소개, 연구 분야, 최근 글
 - about.html: 프로필, 학력, 연구 경험
@@ -29,7 +43,7 @@
 </article>
 ```
 
-프로젝트 등록 후 "Project records will appear here as they are added." 문구를 삭제하거나 변경하세요.
+프로젝트 등록 후 카드에 제목과 링크를 추가하세요.
 
 ## Study Notes 작성
 note-template.html.txt를 새 .html 파일로 복사합니다. study-notes.html의 기존 note-card 블록을 복사해 새 제목, 링크와 요약을 수정합니다. index.html의 Recent notes도 원하는 경우 같은 방식으로 업데이트합니다.
